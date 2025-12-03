@@ -1,0 +1,29 @@
+{
+  "name": "@midudev/tailwind-animations-pluggin",
+  "version": "0.0.1",
+  "description": "Tailwind CSS plugin that adds custom animations to your project.",
+  "main": "./src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "Josué Torres (@midudev)",
+  "license": "ISC",
+  "packageManager": "pnpm@10.24.0",
+  "devDependencies": {
+    "postcss": "8.5.3",
+    "standard": "17.1.2",
+    "tailwindcss": "3.4.17",
+    "vitest": "^4.0.15"
+  },
+  "peerDependencies": {
+    "tailwindcss": "^3.0.0"
+  },
+  "eslintConfig": {
+    "extends": "standard"
+  },
+  "dependencies": {
+    "@csstools/postcss-minify": "^2.0.4"
+  }
+}
