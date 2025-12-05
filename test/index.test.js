@@ -10,4 +10,13 @@ describe("Tailwind Animations Plugin", () => {
 
     expect(css).toMatch("");
   });
+
+  it("use a predefined animation delay", async () => {
+    const css = await generatePluginCss({
+      content: "<div class='animate-delay-100'>hola</div>",
+    });
+    console.log(css);
+
+    expect(css).toMatch(".animate-delay-100{animation-delay:100ms}");
+  });
 });
